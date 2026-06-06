@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary brand color - deep electric blue -->
+    <color name="colorPrimary">#1565C0</color>
+    <!-- Darker shade for status bar -->
+    <color name="colorPrimaryDark">#0D47A1</color>
+    <!-- Accent color - electric yellow for buttons/highlights -->
+    <color name="colorAccent">#FFD600</color>
+
+    <!-- Background colors -->
+    <color name="colorBackground">#F5F7FA</color>
+    <color name="colorCardBackground">#FFFFFF</color>
+
+    <!-- Text colors -->
+    <color name="colorTextPrimary">#212121</color>
+    <color name="colorTextSecondary">#757575</color>
+    <color name="colorTextOnPrimary">#FFFFFF</color>
+
+    <!-- Result box colors -->
+    <color name="colorResultBackground">#E3F2FD</color>
+    <color name="colorResultBorder">#1565C0</color>
+
+    <!-- Error color -->
+    <color name="colorError">#D32F2F</color>
+
+    <!-- List item alternate row -->
+    <color name="colorListEven">#FFFFFF</color>
+    <color name="colorListOdd">#EEF2FF</color>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/colorBackground"
+    android:fitsSystemWindows="true">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbarRecords"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/colorPrimary"
+        app:title="📋 Bill Records"
+        app:titleTextColor="@color/colorTextOnPrimary"
+        app:navigationIcon="@drawable/ic_arrow_back"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ℹ️ Tap any record to view details, edit, or delete."
+        android:textSize="13sp"
+        android:textColor="@color/colorTextSecondary"
+        android:padding="12dp"
+        android:background="#E8EAF6"/>
+
+    <ListView
+        android:id="@+id/listViewRecords"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@color/colorListOdd"
+        android:dividerHeight="1dp"/>
+
+    <TextView
+        android:id="@+id/tvEmptyRecords"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📭 No records saved yet.\nGo back to calculate and save your first bill!"
+        android:textSize="15sp"
+        android:textColor="@color/colorTextSecondary"
+        android:gravity="center"
+        android:padding="32dp"
+        android:visibility="gone"/>
+
+</LinearLayout>

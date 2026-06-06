@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">Electricity Bill Estimator</string>
+    <string name="menu_home">Home</string>
+    <string name="menu_records">Records</string>
+    <string name="menu_about">About</string>
+
+    <!-- Input labels -->
+    <string name="label_month">Select Month</string>
+    <string name="label_units">Units Used (kWh): </string>
+    <string name="label_rebate">Rebate Percentage (%)</string>
+    <string name="hint_rebate">Enter 0 to 5</string>
+
+    <!-- Output labels -->
+    <string name="label_total_charges">Total Charges (RM):</string>
+    <string name="label_final_cost">Final Cost After Rebate (RM):</string>
+
+    <!-- Buttons -->
+    <string name="btn_calculate">⚡ Calculate Bill</string>
+    <string name="btn_save">💾 Save Record</string>
+    <string name="btn_view_records">📋 View All Records</string>
+
+    <!-- Messages -->
+    <string name="msg_saved">Record saved successfully!</string>
+    <string name="msg_calculate_first">Please calculate first before saving.</string>
+    <string name="msg_deleted">Record deleted.</string>
+    <string name="msg_updated">Record updated successfully!</string>
+
+    <!-- About page -->
+    <string name="about_app_url">https://github.com/dirahhhaaa/ElectricityBillApp</string>
+
+    <!-- Months array for Spinner -->
+    <string-array name="months_array">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+
+</resources>
